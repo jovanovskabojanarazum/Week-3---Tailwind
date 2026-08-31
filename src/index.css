@@ -38,19 +38,27 @@
   --color-cream-300: #D8D6CE;
   --color-ink:       #26251e;
   --color-ink-50:    rgba(38, 37, 30, 0.5);
+  --color-pink-50:   #fff1f5;
+  --color-pink-100:  #ffe0ea;
+  --color-pink-200:  #ffc2d4;
+  --color-pink-300:  #ff94b8;
+  --color-pink-400:  #ff5c94;
+  --color-pink-500:  #ff2d78;
+  --color-pink-600:  #e6196b;
+  --color-pink-700:  #c4145a;
 
   /* ── Semantic — purpose-based, reference primitives ──
    * These are the tokens you use in components.
    * e.g. --color-surface → bg-surface, --color-text-primary → text-text-primary */
-  --color-surface:        var(--color-cream-50);
+  --color-surface:        var(--color-pink-100);
   --color-card:           var(--color-cream-100);
   --color-text-primary:   var(--color-ink);
   --color-text-muted:     var(--color-ink-50);
   --color-text-secondary: var(--color-gray-500);
-  --color-action-primary:          var(--color-gray-900);
-  --color-action-primary-hover:    var(--color-gray-700);
-  --color-action-secondary:        var(--color-cream-200);
-  --color-action-secondary-hover:  var(--color-cream-300);
+  --color-action-primary:          var(--color-pink-500);
+  --color-action-primary-hover:    var(--color-pink-600);
+  --color-action-secondary:        var(--color-pink-100);
+  --color-action-secondary-hover:  var(--color-pink-200);
 
   /* ── Component — map to semantic tokens ──
    * These power specific UI elements.
